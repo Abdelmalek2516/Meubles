@@ -1,0 +1,31 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "shop": "Boutique",
+    "contact": "Contact",
+    "cart": "Panier"
+  },
+  "hero": {
+    "subtitle": "Élégance & Confort",
+    "title": "Meubles Luxe",
+    "description": "Découvrez notre collection exclusive de meubles modernes pour un intérieur raffiné.",
+    "cta": "Découvrir"
+  },
+  "products": {
+    "title": "Nos Produits",
+    "add_to_cart": "Ajouter au panier",
+    "sofa": "Canapé Velours",
+    "armchair": "Fauteuil Moderne",
+    "table": "Table à Manger Noyer",
+    "bed": "Lit King Size"
+  },
+  "checkout": {
+    "title": "Finaliser la commande",
+    "total": "Total",
+    "payment_method": "Méthode de paiement",
+    "cash": "Espèces (à la livraison)",
+    "plan": "Paiement par facilité",
+    "confirm": "Confirmer la commande",
+    "success": "Commande réussie !"
+  }
+}
